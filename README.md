@@ -12,6 +12,13 @@ This branch contains the author-approved English presentation edition of the dia
 
 [Click here to view the original Greek version.](https://github.com/john-makris/pms-uml-diagrams/tree/main)
 
+## Academic Thesis
+
+- [Original Greek undergraduate thesis — ESTIA](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701)
+- [English undergraduate thesis (PDF)](thesis/Ioannis_Makris_Thesis_English.pdf)
+
+The English thesis is the author-approved presentation edition. Some UML/ERD diagrams were redrawn and may differ structurally from the originals.
+
 ## Academic Diagrams — 2022
 
 The following diagrams document the design, structure, behavior, and data model of the original application, as presented in the English edition.
